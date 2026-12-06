@@ -53,7 +53,7 @@ Some of my research and development projects are maintained in private repositor
 
 - **ApoE4 & Amyloid-Beta AI Modulators** *(Private)* — A drug-discovery research project involving datasets, source code, and machine learning models for identifying natural ligands as potential modulators of ApoE4–amyloid-beta interactions in Alzheimer's disease.
 - **FinScope** *(Private)* — A research framework for evaluating qualifier-to-value binding in financial question answering, focusing on cases where a model identifies a financial value but associates it with the wrong contextual qualifier.
-- **Financial VLM Systematic Literature Review** *(Private)* — A systematic literature review on multimodal Vision-Language Models for financial time-series forecasting.
+- **Financial VLM SMS** *(Private)* — A Systematic Mapping Study on multimodal Vision-Language Models for financial time-series forecasting.
 - **Smart Home Assistant** *(Private)* — An intelligent home automation system integrating open-source Large Language Models (LLMs), a user-friendly interface, and voice capabilities to control home devices through natural language commands.
 
 ## 📚 Research & Publications
@@ -69,10 +69,10 @@ Some of my research and development projects are maintained in private repositor
 ### Under Review
 
 - **Noise Effects on CNN, Transformer, and MambaOut Architectures in Brain MRI Classification** — Submitted for conference review.
+- **Vision-Language Models in Financial Forecasting: A Systematic Mapping Study** — Submitted for journal review.
 
 ### Ongoing Research
 
-- **Financial VLMs for Time-Series Forecasting: A Systematic Literature Review** — Final revisions underway before submission.
 - **FinScope: Qualifier-to-Value Binding in Financial Question Answering** — Manuscript preparation pending.
 - **ApoE4–Amyloid-Beta Interaction Modulators: Explainable AI & Machine Learning-Driven Discovery** — Computational experiments and simulations in progress.
 - **AI for Clinical Psychology and Personality Research** — Core experiments and manuscript preparation pending.
