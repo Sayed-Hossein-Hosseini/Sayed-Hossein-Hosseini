@@ -65,10 +65,10 @@ Some of my research and development projects are maintained in private repositor
 ### Accepted
 
 - **Modeling and Prediction of Hand Grasp Kinematic Synergies Using EMG Signal and NARX Network** — Accepted at the *33rd National and 11th International Biomedical Engineering Conference (ICBME 2026)*.
+- **Noise Effects on CNN, Transformer, and MambaOut Architectures in Brain MRI Classification** — Accepted at the *30th International Computer Conference of the Computer Society of Iran (CSICC 2026)*.
 
 ### Under Review
 
-- **Noise Effects on CNN, Transformer, and MambaOut Architectures in Brain MRI Classification** — Submitted for conference review.
 - **Vision-Language Models in Financial Forecasting: A Systematic Mapping Study** — Submitted for journal review.
 
 ### Ongoing Research
