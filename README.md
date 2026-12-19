@@ -64,8 +64,8 @@ Some of my research and development projects are maintained in private repositor
 
 ### Accepted
 
+- [**Noise Effects on CNN, Transformer, and MambaOut Architectures in Brain MRI Classification**](https://arxiv.org/abs/2612.27562) — Accepted at the *30th International Computer Conference of the Computer Society of Iran (CSICC 2026)*.
 - **Modeling and Prediction of Hand Grasp Kinematic Synergies Using EMG Signal and NARX Network** — Accepted at the *33rd National and 11th International Biomedical Engineering Conference (ICBME 2026)*.
-- **Noise Effects on CNN, Transformer, and MambaOut Architectures in Brain MRI Classification** — Accepted at the *30th International Computer Conference of the Computer Society of Iran (CSICC 2026)*.
 
 ### Under Review
 
